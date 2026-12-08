@@ -1,6 +1,6 @@
 # Dashboard de auditoría
 
-_Generado automáticamente el 2026-12-08 02:40 UTC por `scripts/dashboard.py`. No editar a mano — lo regenera `.github/workflows/dashboard.yml`. Panel visual: [`docs/dashboard.html`](dashboard.html)._
+_Generado automáticamente el 2026-12-08 23:49 UTC por `scripts/dashboard.py`. No editar a mano — lo regenera `.github/workflows/dashboard.yml`. Panel visual: [`docs/dashboard.html`](dashboard.html)._
 
 | Ticket | Spec | Jira | Pipelines | PRs |
 |---|---|---|---|---|
