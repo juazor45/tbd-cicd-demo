@@ -1,10 +1,10 @@
 # Dashboard de auditoría
 
-_Generado automáticamente el 2026-12-12 06:13 UTC por `scripts/dashboard.py`. No editar a mano — lo regenera `.github/workflows/dashboard.yml`. Panel visual: [`docs/dashboard.html`](dashboard.html)._
+_Generado automáticamente el 2026-12-15 10:22 UTC por `scripts/dashboard.py`. No editar a mano — lo regenera `.github/workflows/dashboard.yml`. Panel visual: [`docs/dashboard.html`](dashboard.html)._
 
 | Ticket | Spec | Jira | Pipelines | PRs |
 |---|---|---|---|---|
-| **SCRUM-14** | [Agregar la divisa GBP al conversor de tipos de cambio](../specs/SCRUM-14.yml) | ⚠️ No se pudo leer SCRUM-14 (HTTP 503). Puede no existir o fallar la autenticación. | — sin ejecuciones encontradas — | [Ver PRs](https://github.com/juazor45/tbd-cicd-demo/pulls?q=is%3Apr+SCRUM-14) |
+| **SCRUM-14** | [Agregar la divisa GBP al conversor de tipos de cambio](../specs/SCRUM-14.yml) | ⚠️ No se pudo leer SCRUM-14 (HTTP 404). Puede no existir o fallar la autenticación. | — sin ejecuciones encontradas — | [Ver PRs](https://github.com/juazor45/tbd-cicd-demo/pulls?q=is%3Apr+SCRUM-14) |
 
 ---
 
